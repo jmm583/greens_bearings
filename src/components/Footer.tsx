@@ -1,12 +1,13 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
-import { openProductPage } from '../config/store';
+import { PRODUCT_URL } from '../config/store';
+import logo from '../assets/2nd-nature-logo.webp';
 export default function Footer() {
   return (
     <footer className="site-footer">
-      <Link className="footer-brand" to="/"><span>2nd Nature</span><small>SKATEBOARDING</small></Link>
+      <Link className="footer-brand" to="/"><img src={logo} alt="2nd Nature" /></Link>
       <span>PEEKSKILL, NY</span>
-      <button onClick={openProductPage}>SHOP GREENS <ArrowUpRight size={15}/></button>
+      <a className="footer-shop-link" href={PRODUCT_URL} target="_blank" rel="noopener noreferrer">SHOP GREENS <ArrowUpRight size={15}/></a>
       <span>© 2ND NATURE</span>
     </footer>
   );

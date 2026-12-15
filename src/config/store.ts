@@ -6,5 +6,5 @@ export const openProductPage = () => {
     window.alert('Add your product URL in src/config/store.ts first.');
     return;
   }
-  window.location.assign(PRODUCT_URL);
+  window.open(PRODUCT_URL, '_blank', 'noopener,noreferrer');
 };
